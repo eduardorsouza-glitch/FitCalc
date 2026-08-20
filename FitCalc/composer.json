@@ -1,0 +1,28 @@
+{
+    "name": "ana/fitcalc",
+    "description": "Calculadora de IMC",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "ana/fitcalc": "FitCalc/",
+            "Controller\\": "Controller/",
+            "Model\\": "Model/"
+        },
+        "files": [
+            "Config/configuration.php"
+        ]
+    },
+    
+    "authors": [
+        {
+            "name": "analuisadev",
+            "email": "analuisavidal89@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": ">=8.3",
+        "ext-mbstring": "*"
+    }
+}
